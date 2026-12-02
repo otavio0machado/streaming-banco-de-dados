@@ -1,0 +1,9 @@
+Streaming de Música
+
+Modelo conceitual:
+https://app.brmodeloweb.com/publicview/6b0eb629b4a2722830bd7373
+
+Modelo lógico e físico:
+https://app.brmodeloweb.com/publicview/6b0eb614b4a2722830bd736b
+
+Links públicos para visualização, sem necessidade de login.

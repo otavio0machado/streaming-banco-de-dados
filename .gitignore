@@ -1,0 +1,15 @@
+# Versionar somente os arquivos finais da entrega.
+*
+!.gitignore
+!.gitattributes
+!README.md
+!Streaming_Equipe_E.zip
+!BRModelo_Editavel.zip
+!Relatorio_Streaming_editavel.docx
+!Entrega/
+Entrega/*
+!Entrega/Links_BRModelo.txt
+!Entrega/Modelo_Conceitual.pdf
+!Entrega/Modelo_Logico_Fisico.pdf
+!Entrega/Relatorio_Streaming.pdf
+!Entrega/Streaming_Oracle.sql
